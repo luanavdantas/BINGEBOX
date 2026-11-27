@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aba de Séries</title>
+    <script src="assets/js/login.js"></script>
+    <script>
+        // Verifica se há sessão ativa; se não, redireciona para o login
+        if (!usuarioCorrente.login) {
+            window.location.href = LOGIN_URL;
+        }
+        //Verifica se o admin está logado
+        else if(usuarioCorrente.login == 'admin'){
+            document.getElementById('crud').hidden = false;
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/aba.css">
+</head>
+
+<body>
+    <header>
+        <div class="mobile">
+            <img src="assets/images/logo.png" alt="Logo">
+            <h1>BINGEBOX</h1>
+        </div>
+        <div class="infos">
+            <img class="logo" src="assets/images/logo.png" alt="Logo">
+            <nav class="menu">
+                <a href="home.html">Home</a>
+                <a href="aba.html">Séries</a>
+                <a href="chart.html">Gráfico</a>
+                <button id="logout">Sair</button>
+                <a href="cadastro.html" id="crud" hidden>Cadastro</a>
+            </nav>
+            <div class="browser">
+                <img src="assets/images/lupa.png" alt="Lupa">
+                <input id="search" type="search" placeholder="Buscar séries">
+                <img src="assets/images/menu-icon.png" alt="Lupa">
+            </div>
+        </div>
+    </header>
+    <select id="category">
+        <option value="todas">Todas</option>
+    </select>
+    <main>
+        <p id="message"></p>
+        <h2 class="aviso">Clique no pôster de uma série para acessar sua página de detalhes</h2>
+        <div id="movie-list"></div>
+    </main>
+    <footer>
+        <p>Criado por Luana Dantas - PUC Minas 2026</p>
+        <div class="contato">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=luana.vsdantas@gmail.com" target="_blank">Email</a>
+            <a href="https://www.linkedin.com/in/luanavdantas">Linkedin</a>
+            <a href="https://www.github.com/luanavdantas">Github</a>
+        </div>
+    </footer>
+    <script src="assets/js/aba.js"></script>
+</body>
+
+</html>

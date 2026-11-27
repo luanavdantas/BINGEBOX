@@ -1,0 +1,369 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+h2, h3{
+    font-family: Verdana;
+}
+p, h1, a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    background-color: lightgray;
+}
+.mobile img{
+    display:none;
+}
+.browser img:nth-of-type(2){
+    display:none;
+}
+
+/* CABEÇALHO - INÍCIO*/
+header{
+    background-color: #d3d3d3;
+}
+header h1{
+    font-family: Impact;
+    display: flex;
+    font-size: 70px;
+    justify-content: center;
+    color: rgb(106, 1, 1);
+    background-color: grey;
+}
+.infos{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 20px;
+}
+.infos img{
+    grid-column: 1;
+    grid-row: 1/3;
+    width:100%;
+}
+.menu{
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+.menu a{
+    text-decoration: none;
+    font-size: 25px;
+    color: black
+}
+.browser{
+    display: none;
+}
+
+.browser
+{
+    
+    background-color: gray;
+    color: white;
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+}
+.browser p{
+    margin-left: 5px;
+    font-size: 1.5rem;;
+}
+.browser img{
+    padding: 5px;
+    width:2.5rem;
+}
+.browser input {
+    width: 100%;       
+    border: none;      
+    outline: none;     
+    background: transparent; 
+    color: white;   
+    font-size: 1.5rem;   
+}
+.browser input::placeholder{
+    color: white;    
+    font-size: medium;
+    font-family: Verdana;
+    opacity:1;
+    font-size: 1.5rem;  
+}
+/* CABEÇALHO - FIM*/
+
+/* MAIN - INÍCIO */
+main{
+    padding: 20px;
+    padding-bottom: 0;
+    box-sizing: border-box;
+    float: left;
+    width:68%;
+    background-color: lightgray;
+    height: auto;
+}
+main h2{
+    padding-bottom: 15px;
+    color: rgb(106, 1, 1);
+}
+.sugestoes img{
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+}
+.sugestoes div{
+    padding: 10px;
+    padding-left: 0;
+    flex-shrink: 1; 
+    min-width: 50px;
+    width:20%;
+    max-width:100%;
+}
+.sugestoes div p{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.sugestoes{
+    display: flex;
+    width: 100%;
+}
+.favoritos div{
+    padding: 10px;
+    padding-left: 0;
+    width:100%;
+    max-width:100%;
+    flex-shrink: 1; 
+    min-width: 50px;
+}
+.favoritos div img{
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+}
+.favoritos div p{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.carousel-control-prev{
+    left: -6%;  
+    padding-bottom: 3rem;
+}
+.carousel-control-next{
+    right: -4%;
+    padding-bottom: 3rem;
+}
+.series img{
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+}
+.series div{
+    padding: 10px;
+    padding-left: 0;
+    width:20%;
+    max-width:100%;
+    flex-shrink: 1; 
+    min-width: 50px;
+}
+.series div p{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.series{
+    display: flex;
+    width: 100%;
+}
+/* MAIN - FIM */
+
+/* SECTION - INÍCIO */
+
+section{
+    background-color: gray;
+    color: white;
+    box-sizing: border-box;
+    float: right;
+    width:32%;
+    height: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+    border-right: 20px solid lightgrey;
+}
+section h3, section h2{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+section h1{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 25px;
+}
+section img
+{
+    width: 246px;
+    max-width: 100%;
+    height: auto;
+    padding: 15px;
+}
+
+/* SECTION - FIM */
+
+/* RODAPÉ - INÍCIO */
+footer{
+    background-color: rgb(106, 1, 1);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    clear: both;
+}
+.contato a{
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+footer a[href^="mailto:"] {
+    position: relative;
+    z-index: 10;
+}
+footer p{
+    font-size: 1.5rem;
+}
+/* RODAPÉ - FIM */
+
+/* MEDIA QUERIES - INÍCIO */
+@media screen and (min-width:768px) and (max-width:1023px) {
+section img
+{
+    width: 75%;
+}
+section h2{
+    font-size: 1.2rem;
+    padding: 0;
+    margin: 0;
+}
+section h1{
+    font-size: 1.7rem;
+}
+section{
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+main h2{
+    padding-top:15px;
+    font-size: 1.5rem;
+}
+main h3{
+    font-size: 1.2rem;
+}
+.browser img:first-of-type{
+        max-width: 100%;
+        width:4%;
+    }
+    footer p{
+    font-size: 1.5rem;
+}
+}
+
+@media screen and (max-width:767px) {
+    .sugestoes div{
+        width: 25%;
+    }
+    .series div{
+        width: 25%;
+    }
+    header {
+        background-color: grey;
+    }
+    header .infos img.logo{
+        display:none;
+    }
+    .menu{
+        display:none;
+    }
+    .mobile{
+        padding-right: 10%;
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        width: 90%;
+    }
+    .mobile img{
+        display:block;
+        max-width: 100%;
+        width: 30%;
+        height: auto;
+        padding-right: 5%;
+    }
+    .mobile h1{
+        margin: 0;
+        font-size: 4rem;
+    }
+    .browser{
+        grid-column: 1/3;
+        background-color: lightgray;
+    }
+    .browser input::placeholder{
+        color: grey;
+    }
+    .browser img:first-of-type{
+        max-width: 100%;
+        width:2rem;
+    }
+    .browser img:nth-of-type(2)
+    {
+        display: block;
+        max-width: 100%;
+        width:3rem;
+        background-color: lightgray;
+    }
+    
+    section{
+        display:none;
+    }
+    main{
+        clear: both;
+        width:100%;
+    }
+    main h2{
+        font-size: medium;
+    }
+    main h3{
+        font-size: small;
+    }
+    .serie10
+    {
+        display:none;
+    }
+    footer{
+        display: block;
+        font-size: 90%;
+        box-sizing: border-box;
+    }
+    footer p{
+    font-size: 1rem;
+}
+    .contato a{
+        padding-left: 0;
+        font-size: 1rem;
+    }
+    .infos{
+        padding-top: 0;
+    }
+}
+/* MEDIA QUERIES - FIM */
+
+
+

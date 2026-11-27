@@ -1,0 +1,893 @@
+{
+  "series": [
+    {
+      "id": 1,
+      "nome": "Narcos",
+      "nota_imdb": 8.8,
+      "poster": "https://i.imgur.com/AjnQgna.jpegpg",
+      "ano": 2015,
+      "descricaoCurta": "Narra a vida e a queda de Pablo Escobar, o implacável chefe do Cartel de Medellín, que também foi deputado, pai de família e visto pelos mais pobres como um novo Robin Hood.",
+      "descricaoCompleta": "Na Colômbia dos anos 1970 e 1980, Pablo Escobar deixa o pequeno contrabando para fundar o Cartel de Medellín e construir um império bilionário do tráfico de cocaína. Enquanto compra políticos, financia obras para os mais pobres e chega a se eleger deputado, ele espalha violência pelo país. Os agentes da DEA Steve Murphy e Javier Peña, junto com a polícia colombiana, passam anos em uma caçada cada vez mais perigosa e moralmente turva até cercarem o criminoso.",
+      "categoria": "Crime",
+      "tags": [
+        "Netflix",
+        "Sem prêmios"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 2,
+      "nome": "Dark",
+      "nota_imdb": 8.7,
+      "poster": "https://i.imgur.com/SBJbYde.jpeg",
+      "ano": 2017,
+      "descricaoCurta": "Saga familiar com toques sobrenaturais ambientada em uma cidade alemã, onde o desaparecimento de duas crianças expõe as vidas duplas e as relações fraturadas de quatro famílias.",
+      "descricaoCompleta": "Na cidade alemã de Winden, o desaparecimento de duas crianças reabre feridas antigas e revela segredos de quatro famílias ligadas por gerações. A investigação leva Jonas e os demais moradores a uma caverna sob a usina nuclear, uma passagem que conecta épocas diferentes. Entre viagens no tempo, paradoxos e destinos que se repetem, a série mostra que passado, presente e futuro estão presos em um ciclo do qual é muito difícil escapar.",
+      "categoria": "Ficção Científica",
+      "tags": [
+        "Netflix",
+        "Grimme-Preis"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 3,
+      "nome": "La Casa de Papel",
+      "nota_imdb": 8.2,
+      "poster": "https://i.imgur.com/A5MFOUt.jpeg",
+      "ano": 2017,
+      "descricaoCurta": "Um grupo de ladrões muito peculiares invade a Fábrica Nacional de Moeda e Selo para executar o assalto mais perfeito da história da Espanha e levar para casa 2,4 bilhões de euros.",
+      "descricaoCompleta": "Um misterioso homem conhecido como Professor recruta oito criminosos com habilidades distintas para executar o maior assalto já planejado: invadir a Fábrica Nacional de Moeda e Selo da Espanha e imprimir bilhões de euros. Trancados lá dentro com reféns, os ladrões, identificados por nomes de cidades, seguem o plano meticuloso do Professor enquanto a polícia cerca o prédio. Conflitos internos, imprevistos e relações pessoais colocam o golpe em risco a cada episódio.",
+      "categoria": "Crime",
+      "tags": [
+        "Netflix",
+        "Emmy Internacional"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 4,
+      "nome": "The White Lotus",
+      "nota_imdb": 7.9,
+      "poster": "https://i.imgur.com/HxQyqpy.jpeg",
+      "ano": 2021,
+      "descricaoCurta": "Sátira social ambientada em um resort tropical exclusivo, que acompanha as peripécias de hóspedes e funcionários ao longo de uma semana.",
+      "descricaoCompleta": "Em cada temporada, hóspedes ricos e funcionários de um resort de luxo se cruzam durante uma semana de férias aparentemente perfeita. Por trás do cenário paradisíaco, a série satiriza privilégios, desigualdade, relacionamentos e egos, em tramas que acumulam tensão até terminar com a revelação de que alguém morreu. O humor ácido e o suspense se misturam ao retrato de pessoas que não conseguem fugir de si mesmas, nem de férias.",
+      "categoria": "Comédia",
+      "tags": [
+        "HBO Max",
+        "Emmy",
+        "Globo de Ouro"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 5,
+      "nome": "The Last of Us",
+      "nota_imdb": 8.7,
+      "poster": "https://i.imgur.com/HTztwbc.jpeg",
+      "ano": 2023,
+      "descricaoCurta": "Vinte anos após o colapso da civilização, o sobrevivente Joel é contratado para tirar a adolescente Ellie de uma opressiva zona de quarentena, e os dois enfrentam juntos uma jornada brutal pelos Estados Unidos.",
+      "descricaoCompleta": "Duas décadas depois de um fungo transformar grande parte da humanidade em criaturas violentas, Joel, um sobrevivente marcado por uma perda terrível, aceita contrabandear a adolescente Ellie para fora de uma zona de quarentena. Ela parece ser imune à infecção e pode ser a chave para uma cura. Atravessando os Estados Unidos devastados, os dois enfrentam infectados, grupos armados e perigos humanos, e constroem um vínculo quase paternal.",
+      "categoria": "Ficção Científica",
+      "tags": [
+        "HBO Max",
+        "Emmy"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 6,
+      "nome": "The Bear",
+      "nota_imdb": 8.6,
+      "poster": "https://i.imgur.com/WoHT7X7.jpeg",
+      "ano": 2022,
+      "descricaoCurta": "Um jovem chef do mundo da alta gastronomia volta para Chicago para comandar a lanchonete de sanduíches da família e precisa lidar com os negócios, o luto e uma equipe de cozinha cheia de conflitos.",
+      "descricaoCompleta": "Carmy Berzatto, jovem chef premiado de restaurantes sofisticados, volta a Chicago após a morte do irmão para assumir a lanchonete de sanduíches da família, endividada e caótica. Ele precisa lidar com o luto, com as dívidas e com uma equipe de cozinha barulhenta e resistente a mudanças, sob a pressão constante do serviço. Entre brigas, ambição e tentativas de transformar o negócio em algo melhor, a série mostra o caos e o afeto de uma cozinha profissional.",
+      "categoria": "Comédia",
+      "tags": [
+        "Disney+",
+        "Emmy",
+        "Globo de Ouro",
+        "SAG Awards"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 7,
+      "nome": "Dark Matter",
+      "nota_imdb": 7.7,
+      "poster": "https://i.imgur.com/OMa72Xw.jpeg",
+      "ano": 2024,
+      "descricaoCurta": "Jason Dessen, físico, professor e pai de família, é sequestrado nas ruas de Chicago e acorda em uma versão alternativa da própria vida, tentando voltar para sua família em meio a realidades paralelas.",
+      "descricaoCompleta": "Jason Dessen, físico e professor que abriu mão da carreira para formar uma família em Chicago, é sequestrado por um mascarado e acorda em uma realidade na qual fez escolhas diferentes e se tornou um cientista renomado. Sem saber como voltar, ele percorre uma série de mundos paralelos para reencontrar a esposa e o filho. Cada versão da vida que ele poderia ter vivido o faz questionar o que realmente importa.",
+      "categoria": "Ficção Científica",
+      "tags": [
+        "Apple TV+",
+        "Sem prêmios"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 8,
+      "nome": "Outer Banks",
+      "nota_imdb": 7.4,
+      "poster": "https://i.imgur.com/wOZ35AD.jpeg",
+      "ano": 2020,
+      "descricaoCurta": "Um grupo unido de adolescentes locais, os \"Pogues\", vive nas praias de Outer Banks, na Carolina do Norte, e parte em busca de um tesouro em ouro, entre aventuras, romances e perigos.",
+      "descricaoCompleta": "Na Carolina do Norte, os Pogues, um grupo de adolescentes de classe trabalhadora, vivem em constante rivalidade com os Kooks, filhos de famílias ricas. Ao descobrirem pistas sobre um navio naufragado e um tesouro em ouro que pode estar ligado ao desaparecimento do pai de John B, eles se lançam em uma caçada cheia de perigos. No caminho, enfrentam perseguições, traições e romances, e acabam tendo de fugir da polícia e de gente poderosa.",
+      "categoria": "Ação e Aventura",
+      "tags": [
+        "Netflix",
+        "Sem prêmios"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 9,
+      "nome": "Friends",
+      "nota_imdb": 8.9,
+      "poster": "https://i.imgur.com/UQeEYZw.jpeg",
+      "ano": 1994,
+      "descricaoCurta": "Seis amigos na faixa dos 20 e 30 anos vivem em Manhattan, Nova York, e enfrentam juntos amores, carreiras e o processo de amadurecer.",
+      "descricaoCompleta": "Seis amigos no início da vida adulta dividem os dias entre o apartamento, o café Central Perk e as ruas de Nova York. Rachel, Monica, Phoebe, Joey, Chandler e Ross enfrentam altos e baixos no amor, no trabalho e na amizade, com muito humor e situações constrangedoras. Ao longo de dez temporadas, eles amadurecem, se casam, mudam de rumo e descobrem que o apoio mútuo é o que mais importa.",
+      "categoria": "Comédia",
+      "tags": [
+        "Netflix",
+        "HBO Max",
+        "Emmy",
+        "Globo de Ouro",
+        "SAG Awards"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 10,
+      "nome": "Brooklyn Nine-Nine",
+      "nota_imdb": 8.4,
+      "poster": "https://i.imgur.com/1WkcE6h.jpeg",
+      "ano": 2013,
+      "descricaoCurta": "Comédia sobre um detetive talentoso e despreocupado e seu capitão rigoroso na 99ª delegacia do Brooklyn; mais do que o trabalho policial, a série é sobre as pessoas por trás do distintivo.",
+      "descricaoCompleta": "Jake Peralta é um detetive brilhante, mas infantil, da 99ª delegacia do Brooklyn, e seu estilo descontraído entra em choque com a disciplina do novo capitão, Raymond Holt. Entre casos policiais, rivalidades, apostas e romances no escritório, a equipe forma uma família pouco convencional. A série combina humor absurdo com momentos de afeto e tem espaço para discutir temas sociais.",
+      "categoria": "Comédia",
+      "tags": [
+        "Netflix",
+        "Globo de Ouro"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 11,
+      "nome": "The Pitt",
+      "nota_imdb": 8.9,
+      "poster": "https://i.imgur.com/hUqjzb9.jpeg",
+      "ano": 2025,
+      "descricaoCurta": "Retrato realista dos desafios dos profissionais de saúde nos Estados Unidos de hoje, em que cada episódio acompanha uma hora do plantão de 15 horas do Dr. Robby na emergência de um hospital de Pittsburgh.",
+      "descricaoCompleta": "A série acompanha, em tempo quase real, um turno de 15 horas na emergência de um hospital de Pittsburgh, com cada episódio cobrindo uma hora. O Dr. Michael Robby lidera uma equipe de médicos, enfermeiros e residentes sobrecarregados que lidam com casos graves, falta de recursos, tensões pessoais e o peso emocional de salvar vidas. O retrato é realista e mostra o desgaste dos profissionais de saúde.",
+      "categoria": "Drama",
+      "tags": [
+        "HBO Max",
+        "Emmy"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 12,
+      "nome": "The Good Place",
+      "nota_imdb": 8.2,
+      "poster": "https://i.imgur.com/U4vGer9.jpeg",
+      "ano": 2016,
+      "descricaoCurta": "Eleanor Shellstrop morre e, por causa de um erro, vai parar no \"Lugar Bom\" do além-vida, onde, escondendo seu passado, tenta se tornar uma pessoa melhor.",
+      "descricaoCompleta": "Eleanor Shellstrop morre e vai parar no Lugar Bom, uma espécie de paraíso reservado a quem teve uma vida exemplar, mas logo percebe que houve um engano, porque ela estava longe de ser uma boa pessoa. Para não ser descoberta e mandada ao Lugar Ruim, ela tenta aprender ética com Chidi, o professor de filosofia que ocupa a vizinhança. Entre reviravoltas e dilemas morais, a série questiona o que significa ser bom.",
+      "categoria": "Comédia",
+      "tags": [
+        "Netflix",
+        "Hugo"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 13,
+      "nome": "Wandinha",
+      "nota_imdb": 8.1,
+      "poster": "https://i.imgur.com/pBPrwA9.jpeg",
+      "ano": 2022,
+      "descricaoCurta": "Wandinha Addams estuda na Academia Nevermore, onde tenta dominar sua habilidade psíquica, investigar uma onda de assassinatos que assola a cidade e desvendar um mistério sobrenatural que envolveu seus pais.",
+      "descricaoCompleta": "Expulsa de várias escolas, Wandinha Addams é mandada para a Academia Nevermore, um colégio para jovens párias com poderes. Ela tenta controlar a própria visão psíquica enquanto investiga uma série de assassinatos misteriosos que atingem a cidade vizinha. A investigação a leva a revelar segredos sobre a escola, a própria família e uma antiga maldição, enquanto lida com amizades improváveis e com o primeiro contato com o amor.",
+      "categoria": "Fantasia e Sobrenatural",
+      "tags": [
+        "Netflix",
+        "MTV Movie & TV Awards"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 14,
+      "nome": "Anne with an E",
+      "nota_imdb": 8.6,
+      "poster": "https://i.imgur.com/6HLJby9.jpeg",
+      "ano": 2017,
+      "descricaoCurta": "Inspirada em Anne of Green Gables, acompanha a órfã Anne Shirley, de imaginação inesgotável, que conquista os irmãos Cuthbert, seus pais adotivos, e a pequena comunidade de Avonlea.",
+      "descricaoCompleta": "No fim do século XIX, em Avonlea, na Ilha do Príncipe Eduardo, a órfã Anne Shirley, de 13 anos, chega por engano à casa dos irmãos Marilla e Matthew Cuthbert, que esperavam adotar um menino para ajudar na fazenda. Com imaginação sem limites e língua afiada, ela conquista aos poucos a família e a comunidade. A série acompanha seu crescimento e aborda preconceito, luto, identidade e a importância de pertencer a um lugar.",
+      "categoria": "Drama",
+      "tags": [
+        "Netflix",
+        "Canadian Screen Awards"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 15,
+      "nome": "Stranger Things",
+      "nota_imdb": 8.6,
+      "poster": "https://i.imgur.com/eZSeDd8.jpeg",
+      "ano": 2016,
+      "descricaoCurta": "Na cidade fictícia de Hawkins, nos anos 1980, o desaparecimento de um garoto revela experimentos secretos, forças sobrenaturais e uma misteriosa menina com poderes especiais.",
+      "descricaoCompleta": "Em 1983, na pequena cidade de Hawkins, no estado de Indiana, o garoto Will Byers desaparece e seus amigos começam a procurá-lo. Eles encontram Eleven, uma menina com poderes psíquicos que escapou de um laboratório secreto do governo, e descobrem que experimentos ali realizados abriram uma passagem para uma dimensão sombria chamada Mundo Invertido. O grupo precisa enfrentar criaturas terríveis e agentes do governo para proteger a cidade.",
+      "categoria": "Ficção Científica",
+      "tags": [
+        "Netflix",
+        "Emmy",
+        "SAG Awards"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 16,
+      "nome": "Supernatural",
+      "nota_imdb": 8.4,
+      "poster": "https://i.imgur.com/Wff50pc.jpeg",
+      "ano": 2005,
+      "descricaoCurta": "Os irmãos Sam e Dean Winchester viajam pelos Estados Unidos em um Impala 1967, caçando demônios, fantasmas e outras criaturas sobrenaturais.",
+      "descricaoCompleta": "Depois da morte misteriosa da mãe e do desaparecimento do pai, os irmãos Sam e Dean Winchester viajam pelas estradas dos Estados Unidos em um Chevrolet Impala 1967, caçando demônios, fantasmas, monstros e outras criaturas do sobrenatural. A busca pelo pai logo se transforma em uma luta maior, envolvendo anjos, o apocalipse e o próprio inferno. Ao longo de quinze temporadas, os dois só têm um ao outro para enfrentar o pior.",
+      "categoria": "Fantasia e Sobrenatural",
+      "tags": [
+        "HBO Max",
+        "People's Choice Awards",
+        "Teen Choice Awards"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 17,
+      "nome": "13 Reasons Why",
+      "nota_imdb": 7.5,
+      "poster": "https://i.imgur.com/NU13ojJ.jpeg",
+      "ano": 2017,
+      "descricaoCurta": "O estudante Clay Jensen recebe uma caixa com fitas gravadas por Hannah Baker, sua colega e paixão, falecida duas semanas antes, que explica em cada uma delas um dos treze motivos que levaram à sua morte.",
+      "descricaoCompleta": "O adolescente Clay Jensen encontra na porta de casa uma caixa com fitas gravadas por Hannah Baker, colega por quem era apaixonado e que se suicidou semanas antes. Em cada fita ela explica um motivo que a levou àquela decisão e aponta uma pessoa responsável. Ao ouvir os relatos, Clay se vê diante de segredos da escola e das próprias dúvidas, enquanto a série trata de bullying, abuso, saúde mental e do impacto das atitudes de cada um.",
+      "categoria": "Drama",
+      "tags": [
+        "Netflix",
+        "Sem prêmios"
+      ],
+      "destaque": false
+    },
+    {
+      "id": 18,
+      "nome": "Arcane",
+      "nota_imdb": 9.1,
+      "poster": "https://i.imgur.com/gJ9qqgK.jpeg",
+      "ano": 2021,
+      "descricaoCurta": "Série animada baseada em League of Legends que conta a origem de Vi e Jinx em meio ao conflito entre a próspera Piltover e a oprimida Zaun, e o poder que vai separar as duas irmãs.",
+      "descricaoCompleta": "Nas cidades vizinhas e opostas de Piltover, rica e inovadora, e Zaun, pobre e oprimida, as irmãs Vi e Powder, órfãs, crescem em meio à tensão política e a uma tecnologia mágica chamada Hextech. Um acontecimento trágico as separa, e Powder se transforma na instável Jinx, enquanto Vi tenta mudar o rumo das coisas. Com personagens como Jayce, Viktor e Caitlyn, a história acompanha como ambição, pesquisa e vingança levam as duas cidades à beira da guerra.",
+      "categoria": "Ação e Aventura",
+      "tags": [
+        "Netflix",
+        "Emmy",
+        "Annie Awards"
+      ],
+      "destaque": true
+    },
+    {
+      "id": 19,
+      "nome": "The Boys",
+      "nota_imdb": 8.7,
+      "poster": "https://i.imgur.com/Os1HHo2.jpeg",
+      "ano": 2019,
+      "descricaoCurta": "Em um mundo onde super-heróis são celebridades corporativas, um grupo de justiceiros liderado por Billy Butcher tenta expor e deter os abusos dos Sete, em especial do perigoso Homelander.",
+      "descricaoCompleta": "Em um mundo onde super-heróis são celebridades controladas pela corporação Vought, os Sete são ídolos públicos, mas muitos deles escondem comportamentos corruptos e perigosos. Depois de perder a namorada por causa de um deles, Hughie Campbell se une a Billy Butcher, um justiceiro obcecado por vingança, e a um grupo de rebeldes conhecido como Os Rapazes. Juntos, eles tentam expor a verdade sobre os Sete, em especial o instável e poderoso Homelander.",
+      "categoria": "Ação e Aventura",
+      "tags": [
+        "Prime Video",
+        "Critics' Choice Super Awards"
+      ],
+      "destaque": true
+    }
+  ],
+  "personagens": [
+    {
+      "id_serie": 1,
+      "id": 1,
+      "nome": "Pablo Escobar",
+      "foto": "https://i.imgur.com/vHqBNDT.jpeg"
+    },
+    {
+      "id_serie": 1,
+      "id": 2,
+      "nome": "Javier Peña",
+      "foto": "https://i.imgur.com/NrOi4Wm.jpeg"
+    },
+    {
+      "id_serie": 1,
+      "id": 3,
+      "nome": "Steve Murphy",
+      "foto": "https://i.imgur.com/KXv4WBr.jpeg"
+    },
+    {
+      "id_serie": 1,
+      "id": 4,
+      "nome": "Tata Escobar",
+      "foto": "https://i.imgur.com/dolNkPR.jpeg"
+    },
+    {
+      "id_serie": 1,
+      "id": 5,
+      "nome": "Pacho Herrera",
+      "foto": "https://i.imgur.com/ejeCX4h.jpeg"
+    },
+    {
+      "id_serie": 2,
+      "id": 6,
+      "nome": "Jonas Kahnwald",
+      "foto": "https://i.imgur.com/dAi2Ao9.jpeg"
+    },
+    {
+      "id_serie": 2,
+      "id": 7,
+      "nome": "Martha Nielsen",
+      "foto": "https://i.imgur.com/ksMSu75.jpeg"
+    },
+    {
+      "id_serie": 2,
+      "id": 8,
+      "nome": "Peter Doppler",
+      "foto": "https://i.imgur.com/MkPqhWq.jpeg"
+    },
+    {
+      "id_serie": 2,
+      "id": 9,
+      "nome": "Charlotte Doppler",
+      "foto": "https://i.imgur.com/U4ZmLcg.jpeg"
+    },
+    {
+      "id_serie": 2,
+      "id": 10,
+      "nome": "Hannah Kahnwald",
+      "foto": "https://i.imgur.com/xancWAN.jpeg"
+    },
+    {
+      "id_serie": 3,
+      "id": 11,
+      "nome": "El Profesor",
+      "foto": "https://i.imgur.com/rIsFl6l.jpeg"
+    },
+    {
+      "id_serie": 3,
+      "id": 12,
+      "nome": "Tokio",
+      "foto": "https://i.imgur.com/oTYfzUN.jpeg"
+    },
+    {
+      "id_serie": 3,
+      "id": 13,
+      "nome": "Berlín",
+      "foto": "https://i.imgur.com/knWSlnC.jpeg"
+    },
+    {
+      "id_serie": 3,
+      "id": 14,
+      "nome": "Nairobi",
+      "foto": "https://i.imgur.com/lEUS6vI.jpeg"
+    },
+    {
+      "id_serie": 3,
+      "id": 15,
+      "nome": "Río",
+      "foto": "https://i.imgur.com/CMa2l36.jpeg"
+    },
+    {
+      "id_serie": 4,
+      "id": 16,
+      "nome": "Tanya McQuoid",
+      "foto": "https://i.imgur.com/OuMI1H1.jpeg"
+    },
+    {
+      "id_serie": 4,
+      "id": 17,
+      "nome": "Kate Bohr",
+      "foto": "https://i.imgur.com/BSkCylv.jpeg"
+    },
+    {
+      "id_serie": 4,
+      "id": 18,
+      "nome": "Laurie",
+      "foto": "https://i.imgur.com/ebNHaGZ.jpeg"
+    },
+    {
+      "id_serie": 4,
+      "id": 19,
+      "nome": "Belinda Lindsey",
+      "foto": "https://i.imgur.com/0Urxb97.jpeg"
+    },
+    {
+      "id_serie": 4,
+      "id": 20,
+      "nome": "Greg Hunt",
+      "foto": "https://i.imgur.com/ZQT68cc.jpeg"
+    },
+    {
+      "id_serie": 5,
+      "id": 21,
+      "nome": "Joel Miller",
+      "foto": "https://i.imgur.com/MT1Kv7N.jpeg"
+    },
+    {
+      "id_serie": 5,
+      "id": 22,
+      "nome": "Ellie Williams",
+      "foto": "https://i.imgur.com/GouKIAH.jpeg"
+    },
+    {
+      "id_serie": 5,
+      "id": 23,
+      "nome": "Jesse",
+      "foto": "https://i.imgur.com/QFqhfG7.jpeg"
+    },
+    {
+      "id_serie": 5,
+      "id": 24,
+      "nome": "Dina",
+      "foto": "https://i.imgur.com/HVXpuDK.jpeg"
+    },
+    {
+      "id_serie": 5,
+      "id": 25,
+      "nome": "Tommy Miller",
+      "foto": "https://i.imgur.com/lZlLyB3.jpeg"
+    },
+    {
+      "id_serie": 6,
+      "id": 26,
+      "nome": "Carmy Berzatto",
+      "foto": "https://i.imgur.com/vyFAtL3.jpeg"
+    },
+    {
+      "id_serie": 6,
+      "id": 27,
+      "nome": "Sydney Adamu",
+      "foto": "https://i.imgur.com/fPiwDiv.jpeg"
+    },
+    {
+      "id_serie": 6,
+      "id": 28,
+      "nome": "Richie Jerimovich",
+      "foto": "https://i.imgur.com/wTLa3Qu.jpeg"
+    },
+    {
+      "id_serie": 6,
+      "id": 29,
+      "nome": "Marcus",
+      "foto": "https://i.imgur.com/Ol8116h.jpeg"
+    },
+    {
+      "id_serie": 6,
+      "id": 30,
+      "nome": "Sugar Berzatto",
+      "foto": "https://i.imgur.com/BaAimDJ.jpeg"
+    },
+    {
+      "id_serie": 7,
+      "id": 31,
+      "nome": "Jason Dessen",
+      "foto": "https://i.imgur.com/PXD04ix.jpeg"
+    },
+    {
+      "id_serie": 7,
+      "id": 32,
+      "nome": "Daniela Dessen",
+      "foto": "https://i.imgur.com/msAlvNV.jpeg"
+    },
+    {
+      "id_serie": 7,
+      "id": 33,
+      "nome": "Ryan Holder",
+      "foto": "https://i.imgur.com/6jl2W5o.jpeg"
+    },
+    {
+      "id_serie": 7,
+      "id": 34,
+      "nome": "Leighton Vance",
+      "foto": "https://i.imgur.com/KoIxt4A.jpeg"
+    },
+    {
+      "id_serie": 7,
+      "id": 35,
+      "nome": "Amanda Lucas",
+      "foto": "https://i.imgur.com/CXD10t6.jpeg"
+    },
+    {
+      "id_serie": 8,
+      "id": 36,
+      "nome": "John B Routledge",
+      "foto": "https://i.imgur.com/J89Zn2W.jpeg"
+    },
+    {
+      "id_serie": 8,
+      "id": 37,
+      "nome": "Sarah Cameron",
+      "foto": "https://i.imgur.com/0thULYT.jpeg"
+    },
+    {
+      "id_serie": 8,
+      "id": 38,
+      "nome": "Kiara Carrera",
+      "foto": "https://i.imgur.com/vyW3aYB.jpeg"
+    },
+    {
+      "id_serie": 8,
+      "id": 39,
+      "nome": "JJ Maybank",
+      "foto": "https://i.imgur.com/wDP4ihn.jpeg"
+    },
+    {
+      "id_serie": 8,
+      "id": 40,
+      "nome": "Pope Heyward",
+      "foto": "https://i.imgur.com/BAgFJuB.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 41,
+      "nome": "Rachel Green",
+      "foto": "https://i.imgur.com/q9D0IfX.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 42,
+      "nome": "Monica Geller",
+      "foto": "https://i.imgur.com/afGQmUi.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 43,
+      "nome": "Phoebe Buffay",
+      "foto": "https://i.imgur.com/8vlAGhG.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 44,
+      "nome": "Joey Tribbiani",
+      "foto": "https://i.imgur.com/06m4Bej.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 45,
+      "nome": "Chandler Bing",
+      "foto": "https://i.imgur.com/X6AMqAB.jpeg"
+    },
+    {
+      "id_serie": 9,
+      "id": 46,
+      "nome": "Ross Geller",
+      "foto": "https://i.imgur.com/DohRGZa.jpeg"
+    },
+    {
+      "id_serie": 10,
+      "id": 47,
+      "nome": "Jake Peralta",
+      "foto": "https://i.imgur.com/DqQTk77.jpeg"
+    },
+    {
+      "id_serie": 10,
+      "id": 48,
+      "nome": "Amy Santiago",
+      "foto": "https://i.imgur.com/UR8evlj.jpeg"
+    },
+    {
+      "id_serie": 10,
+      "id": 49,
+      "nome": "Raymond Holt",
+      "foto": "https://i.imgur.com/5wyXBIX.jpeg"
+    },
+    {
+      "id_serie": 10,
+      "id": 50,
+      "nome": "Rosa Diaz",
+      "foto": "https://i.imgur.com/UhHdlna.jpeg"
+    },
+    {
+      "id_serie": 10,
+      "id": 51,
+      "nome": "Charles Boyle",
+      "foto": "https://i.imgur.com/SaPUoub.jpeg"
+    },
+    {
+      "id_serie": 11,
+      "id": 52,
+      "nome": "Dr.Robby",
+      "foto": "https://i.imgur.com/ebdD65t.jpeg"
+    },
+    {
+      "id_serie": 11,
+      "id": 53,
+      "nome": "Dr. Frank Langdon",
+      "foto": "https://i.imgur.com/KZSeeWi.jpeg"
+    },
+    {
+      "id_serie": 11,
+      "id": 54,
+      "nome": "Dr. Heather Collins",
+      "foto": "https://i.imgur.com/aqh88Ae.jpeg"
+    },
+    {
+      "id_serie": 11,
+      "id": 55,
+      "nome": "Dr. Samira Mohan",
+      "foto": "https://i.imgur.com/YPML7bT.jpeg"
+    },
+    {
+      "id_serie": 11,
+      "id": 56,
+      "nome": "Dana Evans",
+      "foto": "https://i.imgur.com/HiFjFmL.jpeg"
+    },
+    {
+      "id_serie": 12,
+      "id": 57,
+      "nome": "Eleanor Shellstrop",
+      "foto": "https://i.imgur.com/yTbzksG.jpeg"
+    },
+    {
+      "id_serie": 12,
+      "id": 58,
+      "nome": "Chidi Anagonye",
+      "foto": "https://i.imgur.com/PaOGnf7.jpeg"
+    },
+    {
+      "id_serie": 12,
+      "id": 59,
+      "nome": "Tahani Al-Jamil",
+      "foto": "https://i.imgur.com/O2fRZTV.jpeg"
+    },
+    {
+      "id_serie": 12,
+      "id": 60,
+      "nome": "Jason Mendoza",
+      "foto": "https://i.imgur.com/xzIjGJr.jpeg"
+    },
+    {
+      "id_serie": 12,
+      "id": 61,
+      "nome": "Michael",
+      "foto": "https://i.imgur.com/tYbmMQp.jpeg"
+    },
+    {
+      "id_serie": 13,
+      "id": 62,
+      "nome": "Wandinha Addams",
+      "foto": "https://i.imgur.com/QRNtPze.jpeg"
+    },
+    {
+      "id_serie": 13,
+      "id": 63,
+      "nome": "Enid Sinclair",
+      "foto": "https://i.imgur.com/ZpJg97A.jpeg"
+    },
+    {
+      "id_serie": 13,
+      "id": 64,
+      "nome": "Tyler Galpin",
+      "foto": "https://i.imgur.com/ubjOr3S.jpeg"
+    },
+    {
+      "id_serie": 13,
+      "id": 65,
+      "nome": "Xavier Thorpe",
+      "foto": "https://i.imgur.com/JAn1V9F.jpeg"
+    },
+    {
+      "id_serie": 13,
+      "id": 66,
+      "nome": "Morticia Addams",
+      "foto": "https://i.imgur.com/VnPIsRI.jpeg"
+    },
+    {
+      "id_serie": 14,
+      "id": 67,
+      "nome": "Anne Shirley",
+      "foto": "https://i.imgur.com/cwoHqPm.jpeg"
+    },
+    {
+      "id_serie": 14,
+      "id": 68,
+      "nome": "Gilbert Blythe",
+      "foto": "https://i.imgur.com/RiZbhWP.jpeg"
+    },
+    {
+      "id_serie": 14,
+      "id": 69,
+      "nome": "Marilla Cuthbert",
+      "foto": "https://i.imgur.com/iDved0O.jpeg"
+    },
+    {
+      "id_serie": 14,
+      "id": 70,
+      "nome": "Matthew Cuthbert",
+      "foto": "https://i.imgur.com/Tl5u1eg.jpeg"
+    },
+    {
+      "id_serie": 14,
+      "id": 71,
+      "nome": "Diana Barry",
+      "foto": "https://i.imgur.com/a86yk93.jpeg"
+    },
+    {
+      "id_serie": 15,
+      "id": 72,
+      "nome": "Eleven",
+      "foto": "https://i.imgur.com/ri5rq4t.jpeg"
+    },
+    {
+      "id_serie": 15,
+      "id": 73,
+      "nome": "Mike Wheeler",
+      "foto": "https://i.imgur.com/4JEMzAw.jpeg"
+    },
+    {
+      "id_serie": 15,
+      "id": 74,
+      "nome": "Dustin Henderson",
+      "foto": "https://i.imgur.com/Uof3cEB.jpeg"
+    },
+    {
+      "id_serie": 15,
+      "id": 75,
+      "nome": "Will Byers",
+      "foto": "https://i.imgur.com/9l6QVJQ.jpeg"
+    },
+    {
+      "id_serie": 15,
+      "id": 76,
+      "nome": "Steve Harrington",
+      "foto": "https://i.imgur.com/qXqemyH.jpeg"
+    },
+    {
+      "id_serie": 16,
+      "id": 77,
+      "nome": "Sam Winchester",
+      "foto": "https://i.imgur.com/U6aBi2e.jpeg"
+    },
+    {
+      "id_serie": 16,
+      "id": 78,
+      "nome": "Dean Winchester",
+      "foto": "https://i.imgur.com/volLFNG.jpeg"
+    },
+    {
+      "id_serie": 16,
+      "id": 79,
+      "nome": "Castiel",
+      "foto": "https://i.imgur.com/LOnmxmK.jpeg"
+    },
+    {
+      "id_serie": 16,
+      "id": 80,
+      "nome": "Lucifer",
+      "foto": "https://i.imgur.com/zou1znt.jpeg"
+    },
+    {
+      "id_serie": 16,
+      "id": 81,
+      "nome": "Crowley",
+      "foto": "https://i.imgur.com/568QYWo.jpeg"
+    },
+    {
+      "id_serie": 17,
+      "id": 82,
+      "nome": "Clay Jensen",
+      "foto": "https://i.imgur.com/ypg7UTf.jpeg"
+    },
+    {
+      "id_serie": 17,
+      "id": 83,
+      "nome": "Hannah Baker",
+      "foto": "https://i.imgur.com/8lRi990.jpeg"
+    },
+    {
+      "id_serie": 17,
+      "id": 84,
+      "nome": "Justin Foley",
+      "foto": "https://i.imgur.com/B5JoZLl.jpeg"
+    },
+    {
+      "id_serie": 17,
+      "id": 85,
+      "nome": "Jessica Davis",
+      "foto": "https://i.imgur.com/sW79f71.jpeg"
+    },
+    {
+      "id_serie": 17,
+      "id": 86,
+      "nome": "Tony Padilla",
+      "foto": "https://i.imgur.com/fatnqnO.jpeg"
+    },
+    {
+      "id_serie": 18,
+      "id": 87,
+      "nome": "Jinx",
+      "foto": "https://i.imgur.com/32LJbU7.jpeg"
+    },
+    {
+      "id_serie": 18,
+      "id": 88,
+      "nome": "Vi",
+      "foto": "https://i.imgur.com/Oo6PyuI.jpeg"
+    },
+    {
+      "id_serie": 18,
+      "id": 89,
+      "nome": "Jayce Talis",
+      "foto": "https://i.imgur.com/WCeCZvd.jpeg"
+    },
+    {
+      "id_serie": 18,
+      "id": 90,
+      "nome": "Viktor",
+      "foto": "https://i.imgur.com/Y8jYBNq.jpeg"
+    },
+    {
+      "id_serie": 18,
+      "id": 91,
+      "nome": "Caitlyn Kiramman",
+      "foto": "https://i.imgur.com/mu0TJrR.jpeg"
+    },
+    {
+      "id_serie": 19,
+      "id": 92,
+      "nome": "Billy Butcher",
+      "foto": "https://i.imgur.com/TrRlXlR.jpeg"
+    },
+    {
+      "id_serie": 19,
+      "id": 93,
+      "nome": "Hughie Campbell",
+      "foto": "https://i.imgur.com/qRH6ZZc.jpeg"
+    },
+    {
+      "id_serie": 19,
+      "id": 94,
+      "nome": "Homelander",
+      "foto": "https://i.imgur.com/Vcj0i8i.jpeg"
+    },
+    {
+      "id_serie": 19,
+      "id": 95,
+      "nome": "Starlight",
+      "foto": "https://i.imgur.com/zAZjVVr.jpeg"
+    },
+    {
+      "id_serie": 19,
+      "id": 96,
+      "nome": "Kevin",
+      "foto": "https://i.imgur.com/KFPOenM.jpeg"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com"
+    },
+    {
+      "id": 2,
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com"
+    }
+  ],
+  "favoritos": []
+}
