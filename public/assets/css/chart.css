@@ -88,7 +88,7 @@ header h1{
     position: relative;
 }
 
-.series {
+.series-chart {
     display: flex;
     flex-direction: column;
     flex: 1;

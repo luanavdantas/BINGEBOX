@@ -2,27 +2,7 @@
    Shell visual dos apps de exemplo (Bootstrap + CSS próprio)
    Carregar DEPOIS do CSS de cada app. Não altera markup nem JS.
    ============================================================ */
-@font-face {
-  font-family: "Montserrat";
-  font-style: normal;
-  font-weight: 500 800;
-  font-display: swap;
-  src: url("../../assets/fonts/montserrat-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Geist";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("../../assets/fonts/geist-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Geist Mono";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("../../assets/fonts/geist-mono-latin.woff2") format("woff2");
-}
+
 
 :root {
   --wt-purple: 84 48 191;
@@ -56,11 +36,11 @@
 
 body {
   font-family: "Geist", system-ui, -apple-system, sans-serif;
-  background: #ffffff;
+  background: lightgray;
   color: #0a0a0a;
   -webkit-font-smoothing: antialiased;
 }
-body:has(> h1):not(:has(#map)) { padding: 1.25rem; }
+body:has(> h1):not(:has(#map)) { padding: 0; }
 .is-standalone body { padding-bottom: 5rem; }
 body:has(.login-card) {
   background:

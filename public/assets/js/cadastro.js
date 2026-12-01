@@ -8,7 +8,7 @@
 // Atualizado para usar a rota /api do projeto
 
 // URL base da API JSON Server (rota /api definida em server/api/routes.json)
-const apiUrl = '/api/contatos';
+const apiUrl = 'http://localhost:3000/series';
 const logout = document.getElementById('logout');
 logout.addEventListener('click', sair);
 function sair(){
