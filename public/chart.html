@@ -6,15 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Gráfico</title>
     <script src="assets/js/login.js"></script>
-    <script>
-        // Verifica se há sessão ativa; se não, redireciona para o login
-        if (!usuarioCorrente.login) {
-            window.location.href = LOGIN_URL;
-        }
-        else if(usuarioCorrente.login == 'admin'){
-            document.getElementById('crud').hidden = false;
-        }
-    </script>
+    <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/chart.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -27,6 +19,7 @@
         </div>
         <div class="infos">
             <img class="logo" src="assets/images/logo.png" alt="Logo">
+            <button class="menu-toggle">☰</button>
             <nav class="menu">
                 <a href="home.html">Home</a>
                 <a href="aba.html">Séries</a>
@@ -59,6 +52,15 @@
             <a href="https://www.github.com/luanavdantas">Github</a>
         </div>
     </footer>
+    <script>
+        // Verifica se há sessão ativa; se não, redireciona para o login
+        if (!usuarioCorrente.login) {
+            window.location.href = LOGIN_URL;
+        }
+        else if(usuarioCorrente.login == 'admin'){
+            document.getElementById('crud').hidden = false;
+        }
+    </script>
     <script src="assets/js/chart.js"></script>
 </body>
 

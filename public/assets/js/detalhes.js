@@ -81,5 +81,12 @@ async function verificacao() {
         console.error(erro);
     }
 }
+const toggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('.menu');
 
+toggle.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  toggle.setAttribute('aria-expanded', aberto);
+  toggle.textContent = aberto ? '✕' : '☰';
+});
 verificacao();

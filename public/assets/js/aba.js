@@ -83,7 +83,7 @@ async function carregarSeries() {
     message.textContent = "Carregando...";
     movieList.innerHTML = "";
     const movies = await fetchSeries();
-    console.log(movies);
+    //console.log(movies);
     renderMovies(movies);
 }
 
@@ -100,5 +100,13 @@ async function renderCategories() {
 }
 searchInput.addEventListener("input", carregarSeries);
 categ.addEventListener("change", carregarSeries);
+const toggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('.menu');
+
+toggle.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  toggle.setAttribute('aria-expanded', aberto);
+  toggle.textContent = aberto ? '✕' : '☰';
+});
 carregarSeries();
 renderCategories();

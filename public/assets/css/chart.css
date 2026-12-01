@@ -53,6 +53,13 @@ header h1{
     font-size: 25px;
     color: black
 }
+#logout{
+    font-size: 25px;
+    width: 5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: grey 5px;
+    border-radius: 4px;
+}
 /* CABEÇALHO - FIM*/
  
 /* MAIN - INÍCIO */
@@ -199,6 +206,10 @@ footer p{
     footer p{
         font-size: 1.5rem;
     }
+    .menu{
+    gap: 20px;
+    margin: 0;
+}
 }
  
 @media screen and (max-width:767px) {

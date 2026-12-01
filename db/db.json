@@ -13,7 +13,8 @@
         "Netflix",
         "Sem prêmios"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": false
     },
     {
       "id": 2,
@@ -28,7 +29,8 @@
         "Netflix",
         "Grimme-Preis"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": true
     },
     {
       "id": 3,
@@ -43,7 +45,8 @@
         "Netflix",
         "Emmy Internacional"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 4,
@@ -59,7 +62,8 @@
         "Emmy",
         "Globo de Ouro"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": true
     },
     {
       "id": 5,
@@ -74,7 +78,8 @@
         "HBO Max",
         "Emmy"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": true
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
         "Globo de Ouro",
         "SAG Awards"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
         "Apple TV+",
         "Sem prêmios"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
         "Netflix",
         "Sem prêmios"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 9,
@@ -139,7 +147,8 @@
         "Globo de Ouro",
         "SAG Awards"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": true
     },
     {
       "id": 10,
@@ -154,7 +163,8 @@
         "Netflix",
         "Globo de Ouro"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 11,
@@ -169,7 +179,8 @@
         "HBO Max",
         "Emmy"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": false
     },
     {
       "id": 12,
@@ -184,7 +195,8 @@
         "Netflix",
         "Hugo"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 13,
@@ -199,7 +211,8 @@
         "Netflix",
         "MTV Movie & TV Awards"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 14,
@@ -214,7 +227,8 @@
         "Netflix",
         "Canadian Screen Awards"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 15,
@@ -230,7 +244,8 @@
         "Emmy",
         "SAG Awards"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 16,
@@ -246,7 +261,8 @@
         "People's Choice Awards",
         "Teen Choice Awards"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 17,
@@ -261,7 +277,8 @@
         "Netflix",
         "Sem prêmios"
       ],
-      "destaque": false
+      "destaque": false,
+      "favorito": false
     },
     {
       "id": 18,
@@ -277,7 +294,8 @@
         "Emmy",
         "Annie Awards"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": false
     },
     {
       "id": 19,
@@ -292,7 +310,8 @@
         "Prime Video",
         "Critics' Choice Super Awards"
       ],
-      "destaque": true
+      "destaque": true,
+      "favorito": false
     }
   ],
   "personagens": [
@@ -879,14 +898,16 @@
       "login": "admin",
       "senha": "123",
       "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
+      "email": "admin@abc.com",
+      "foto": "/assets/images/foto1.png"
     },
     {
       "id": 2,
       "login": "user",
       "senha": "123",
       "nome": "Usuario Comum",
-      "email": "user@abc.com"
+      "email": "user@abc.com",
+      "foto": "/assets/images/foto2.png"
     }
   ],
   "favoritos": []

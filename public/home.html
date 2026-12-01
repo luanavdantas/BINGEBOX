@@ -23,6 +23,7 @@
         </div>
         <div class="infos">
             <img class="logo" src="assets/images/logo.png" alt="Logo">
+            <button class="menu-toggle">☰</button>
             <nav class="menu">
                 <a href="home.html">Home</a>
                 <a href="aba.html">Séries</a>
@@ -59,15 +60,19 @@
             </button>
         </div>
         <h3><b>Favoritos</b></h3>
-        <div class="d-flex favoritos"></div>
+        <div id="carouselFavoritos" class="carousel slide">
+            <div class="carousel-inner" id="favs"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselFavoritos" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselFavoritos" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
     </main>
-    <section>
-        <img src="assets/images/usuario1.png" alt="Foto de perfil">
-        <h3>usuario1</h3>
-        <h2>Série favorita</h2>
-        <img src="assets/images/brooklyn99.jpg" alt="Brooklyn 99">
-        <h1>Brooklyn 99</h1>
-    </section>
+    <section class="user"></section>
     <footer>
         <p>Criado por Luana Dantas - PUC Minas 2026</p>
         <div class="contato">
