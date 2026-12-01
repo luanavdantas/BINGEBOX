@@ -899,7 +899,8 @@
       "senha": "123",
       "nome": "Administrador do Sistema",
       "email": "admin@abc.com",
-      "foto": "/assets/images/foto1.png"
+      "foto": "/assets/images/foto1.png",
+      "serie_destaque": null
     },
     {
       "id": 2,
@@ -907,7 +908,8 @@
       "senha": "123",
       "nome": "Usuario Comum",
       "email": "user@abc.com",
-      "foto": "/assets/images/foto2.png"
+      "foto": "/assets/images/foto2.png",
+      "serie_destaque": null
     }
   ],
   "favoritos": []

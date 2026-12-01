@@ -25,7 +25,7 @@ async function renderSeries(qnt) {
             item.appendChild(slideAtual);
             carouselSeries.appendChild(item);
         }
-        
+
 
         const card = document.createElement('div');
         const link = document.createElement('container');
@@ -37,15 +37,15 @@ async function renderSeries(qnt) {
         const heart = document.createElement('button');
         heart.innerHTML = coracao;
         heart.className = 'favorito';
-        if(s.favorito) heart.classList.add('ativo');
+        if (s.favorito) heart.classList.add('ativo');
         heart.addEventListener('click', async () => {
             const novoValor = !heart.classList.contains('ativo');
 
             fetch(`${API}/series/${s.id}`, {
-                    method: 'PATCH',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ favorito: novoValor })
-                });
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ favorito: novoValor })
+            });
             heart.classList.toggle('ativo', novoValor);
         });
         card.appendChild(heart);
@@ -64,7 +64,7 @@ async function renderSeries(qnt) {
             item.appendChild(slideAtual);
             carouselSugestoes.appendChild(item);
         }
-        
+
         const card = document.createElement('div');
         const link = document.createElement('container');
         link.innerHTML = `<a href=detalhe.html?id=${f.id}><img src="${f.poster}" referrerpolicy="no-referrer"></img></a>`;
@@ -75,15 +75,15 @@ async function renderSeries(qnt) {
         const heart = document.createElement('button');
         heart.innerHTML = coracao;
         heart.className = 'favorito';
-        if(f.favorito) heart.classList.add('ativo');
+        if (f.favorito) heart.classList.add('ativo');
         heart.addEventListener('click', async () => {
             const novoValor = !heart.classList.contains('ativo');
 
             fetch(`${API}/series/${f.id}`, {
-                    method: 'PATCH',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ favorito: novoValor })
-                });
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ favorito: novoValor })
+            });
             heart.classList.toggle('ativo', novoValor);
         });
         card.appendChild(heart);
@@ -102,7 +102,7 @@ async function renderSeries(qnt) {
             item.appendChild(slideAtual);
             carouselFavoritos.appendChild(item);
         }
-        
+
         const card = document.createElement('div');
         const link = document.createElement('container');
         link.innerHTML = `<a href=detalhe.html?id=${a.id}><img src="${a.poster}" referrerpolicy="no-referrer"></img></a>`;
@@ -118,10 +118,10 @@ async function renderSeries(qnt) {
             const novoValor = !heart.classList.contains('ativo');
 
             fetch(`${API}/series/${a.id}`, {
-                    method: 'PATCH',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ favorito: novoValor })
-                });
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ favorito: novoValor })
+            });
             heart.classList.toggle('ativo', novoValor);
         });
         card.appendChild(heart);
@@ -131,22 +131,42 @@ async function renderSeries(qnt) {
 function atualizar() {
     renderSeries(mobile.matches ? 4 : 5);
 }
-function renderUser(){
-    sectionUser.innerHTML=
-    `   <img src="${usuarioCorrente.foto}" alt="Foto de perfil">
+function renderUser() {
+    sectionUser.innerHTML =
+        `   
+        <img src="${usuarioCorrente.foto}" alt="Foto de perfil">
         <h3>${usuarioCorrente.login}</h3>
-        <h2>Série favorita</h2>
-        <img src="assets/images/brooklyn99.jpg" alt="Brooklyn 99">
-        <h1>Brooklyn 99</h1>`
+        <h2><b>Série favorita</b></h2>
+        <div class="serie-fav">
+            <h4>Destaque uma série favorita</h4>
+            <button id="abrir-modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus preview-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg></button>
+        </div>
+        <dialog id="modal-serie">
+        <h2><b>Alterar série destacada</b></h2>
+        <div>
+            <button id="salvar-foto">Salvar</button>
+            <button id="fechar-modal">Cancelar</button>
+        </div>
+        </dialog>
+        `
 }
 atualizar();
 renderUser();
-mobile.addEventListener('change', atualizar); 
+mobile.addEventListener('change', atualizar);
 const toggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('.menu');
 
 toggle.addEventListener('click', () => {
-  const aberto = menu.classList.toggle('aberto');
-  toggle.setAttribute('aria-expanded', aberto);
-  toggle.textContent = aberto ? '✕' : '☰';
+    const aberto = menu.classList.toggle('aberto');
+    toggle.setAttribute('aria-expanded', aberto);
+    toggle.textContent = aberto ? '✕' : '☰';
+});
+const modal = document.getElementById('modal-serie');
+
+document.getElementById('abrir-modal').addEventListener('click', () => {
+  modal.showModal();
+});
+
+document.getElementById('fechar-modal').addEventListener('click', () => {
+  modal.close();
 });
