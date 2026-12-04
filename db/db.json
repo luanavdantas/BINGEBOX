@@ -1,20 +1,14 @@
 {
   "series": [
     {
-      "id": 1,
       "nome": "Narcos",
-      "nota_imdb": 8.8,
+      "nota_imdb": "8.8",
       "poster": "https://i.imgur.com/AjnQgna.jpegpg",
-      "ano": 2015,
+      "ano": "2015",
+      "categoria": "Crime",
       "descricaoCurta": "Narra a vida e a queda de Pablo Escobar, o implacável chefe do Cartel de Medellín, que também foi deputado, pai de família e visto pelos mais pobres como um novo Robin Hood.",
       "descricaoCompleta": "Na Colômbia dos anos 1970 e 1980, Pablo Escobar deixa o pequeno contrabando para fundar o Cartel de Medellín e construir um império bilionário do tráfico de cocaína. Enquanto compra políticos, financia obras para os mais pobres e chega a se eleger deputado, ele espalha violência pelo país. Os agentes da DEA Steve Murphy e Javier Peña, junto com a polícia colombiana, passam anos em uma caçada cada vez mais perigosa e moralmente turva até cercarem o criminoso.",
-      "categoria": "Crime",
-      "tags": [
-        "Netflix",
-        "Sem prêmios"
-      ],
-      "destaque": true,
-      "favorito": false
+      "id": 1
     },
     {
       "id": 2,
@@ -900,7 +894,7 @@
       "nome": "Administrador do Sistema",
       "email": "admin@abc.com",
       "foto": "/assets/images/foto1.png",
-      "serie_destaque": null
+      "serie_destaque": 9
     },
     {
       "id": 2,

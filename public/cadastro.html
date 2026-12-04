@@ -104,8 +104,10 @@
                             <th>Nome</th>
                             <th>Nota</th>
                             <th>Ano</th>
-                            <th>Categoria</th>
                             <th>Pôster</th>
+                            <th>Categoria</th>
+                            <th>Descrição curta</th>
+                            <th>Descrição completa</th>
                         </tr>
                     </thead>
                     <tbody id="table-contatos"></tbody>
@@ -126,11 +128,12 @@
                         `<tr>
                             <td>${contato.id}</td>
                             <td>${contato.nome}</td>
-                            <td>${contato.telefone}</td>
-                            <td>${contato.email}</td>
-                            <td>${contato.cidade}</td>
+                            <td>${contato.nota_imdb}</td>
+                            <td>${contato.ano}</td>
+                            <td>${contato.poster}</td>
                             <td>${contato.categoria}</td>
-                            <td>${contato.website}</td>
+                            <td>${contato.descricaoCurta}</td>
+                            <td>${contato.descricaoCompleta}</td>
                         </tr>`;
                 });
             });
@@ -147,11 +150,12 @@
                 }
                 const contato = {
                     nome:      document.getElementById('inputNome').value,
-                    telefone:  document.getElementById('inputTelefone').value,
-                    email:     document.getElementById('inputEmail').value,
-                    cidade:    document.getElementById('inputCidade').value,
+                    nota:  document.getElementById('inputNota').value,
+                    poster:     document.getElementById('inputPoster').value,
+                    ano:    document.getElementById('inputAno').value,
                     categoria: document.getElementById('inputCategoria').value,
-                    website:   document.getElementById('inputSite').value
+                    descricaoCurta:   document.getElementById('inputDescricaoCurta').value,
+                    descricaoCompleta:   document.getElementById('inputDescricaoCompleta').value
                 };
                 createContato(contato, exibeContatos);
                 formContato.reset();
@@ -163,11 +167,12 @@
                 if (!campoId) { displayMessage("Selecione um contato para alterar."); return; }
                 const contato = {
                     nome:      document.getElementById('inputNome').value,
-                    telefone:  document.getElementById('inputTelefone').value,
-                    email:     document.getElementById('inputEmail').value,
-                    cidade:    document.getElementById('inputCidade').value,
+                    nota_imdb:  document.getElementById('inputNota').value,
+                    poster:     document.getElementById('inputPoster').value,
+                    ano:    document.getElementById('inputAno').value,
                     categoria: document.getElementById('inputCategoria').value,
-                    website:   document.getElementById('inputSite').value
+                    descricaoCurta:   document.getElementById('inputDescricaoCurta').value,
+                    descricaoCompleta:   document.getElementById('inputDescricaoCompleta').value
                 };
                 updateContato(parseInt(campoId), contato, exibeContatos);
                 formContato.reset();
@@ -200,11 +205,12 @@
                     const cols = e.target.parentNode.querySelectorAll("td");
                     document.getElementById('inputId').value        = cols[0].innerText;
                     document.getElementById('inputNome').value      = cols[1].innerText;
-                    document.getElementById('inputTelefone').value  = cols[2].innerText;
-                    document.getElementById('inputEmail').value     = cols[3].innerText;
-                    document.getElementById('inputCidade').value    = cols[4].innerText;
+                    document.getElementById('inputNota').value  = cols[2].innerText;
+                    document.getElementById('inputPoster').value     = cols[3].innerText;
+                    document.getElementById('inputAno').value    = cols[4].innerText;
                     document.getElementById('inputCategoria').value = cols[5].innerText;
-                    document.getElementById('inputSite').value      = cols[6].innerText;
+                    document.getElementById('inputDescricaoCurta').value      = cols[6].innerText;
+                    document.getElementById('inputDescricaoCompleta').value      = cols[7].innerText;
                 }
             });
 

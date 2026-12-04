@@ -8,7 +8,7 @@
 // Atualizado para usar a rota /api do projeto
 
 // URL base da API JSON Server (rota /api definida em server/api/routes.json)
-const apiUrl = 'http://localhost:3000/series';
+const ApiUrl = 'http://localhost:3000/series';
 const logout = document.getElementById('logout');
 logout.addEventListener('click', sair);
 function sair(){
@@ -21,7 +21,7 @@ function displayMessage(mensagem) {
 
 // READ - Lê todos os contatos e chama a função de callback com os dados
 function readContato(processaDados) {
-    fetch(apiUrl)
+    fetch(ApiUrl)
         .then(response => response.json())
         .then(data => {
             processaDados(data);
@@ -34,7 +34,7 @@ function readContato(processaDados) {
 
 // CREATE - Cria um novo contato via POST
 function createContato(contato, refreshFunction) {
-    fetch(apiUrl, {
+    fetch(ApiUrl, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
@@ -54,7 +54,7 @@ function createContato(contato, refreshFunction) {
 
 // UPDATE - Atualiza um contato existente via PUT
 function updateContato(id, contato, refreshFunction) {
-    fetch(`${apiUrl}/${id}`, {
+    fetch(`${ApiUrl}/${id}`, {
         method: 'PUT',
         headers: {
             'Content-Type': 'application/json',
@@ -74,7 +74,7 @@ function updateContato(id, contato, refreshFunction) {
 
 // DELETE - Remove um contato via DELETE
 function deleteContato(id, refreshFunction) {
-    fetch(`${apiUrl}/${id}`, {
+    fetch(`${ApiUrl}/${id}`, {
         method: 'DELETE',
     })
         .then(response => response.json())

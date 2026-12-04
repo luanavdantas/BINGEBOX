@@ -323,7 +323,74 @@ section img {
     width: 3rem;
     height: 3rem;
 }
+#modal-serie {
+  position: fixed;
+  inset: 0;
+  margin: auto;                 /* centraliza na horizontal e vertical */
+  width: min(90vw, 480px);
+  max-height: 80vh;
+  padding: 24px;
+  background: grey;
+  color: white;
+  border: 2px solid white;
+  border-radius: 12px;
+}
 
+#modal-serie::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.lista-favoritas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 12px;
+  max-height: 50vh;
+  overflow-y: auto;
+  margin: 16px 0;
+}
+
+.opcao-serie {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 4px;
+  color: inherit;
+  cursor: pointer;
+  text-align: center;
+}
+
+.opcao-serie img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+
+.opcao-serie.selecionada {
+  border-color: rgb(106, 1, 1);
+}
+
+.modal-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.modal-acoes button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-acoes button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.ativo{
+    border: 0;
+}
 /* SECTION - FIM */
 
 /* RODAPÉ - INÍCIO */

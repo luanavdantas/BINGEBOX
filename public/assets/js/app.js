@@ -5,6 +5,7 @@ const carouselFavoritos = document.getElementById('favs');
 const sectionUser = document.querySelector('.user');
 const mobile = window.matchMedia('(max-width: 767px)');
 const logout = document.getElementById('logout');
+let serieSelecionada = null;
 logout.addEventListener('click', sair);
 function sair() {
     window.location.href = 'index.html';
@@ -131,24 +132,76 @@ async function renderSeries(qnt) {
 function atualizar() {
     renderSeries(mobile.matches ? 4 : 5);
 }
-function renderUser() {
+async function renderUser() {
+    const img = document.createElement('img');
+    img.src = usuarioCorrente.foto;
+    sectionUser.appendChild(img);
+    const login = document.createElement('h3');
+    login.textContent = usuarioCorrente.login;
+    sectionUser.appendChild(login);
+    const divSerieFav = document.createElement('div');
+    divSerieFav.classList.add('serie-fav');
+    if (usuarioCorrente.serie_destaque != null) {
+        const respDestaque = await fetch(`${API}/series/${usuarioCorrente.serie_destaque}`);
+        const serieDestaque = await respDestaque.json();
+        divSerieFav.classList.add('ativo');
+        const link = document.createElement('container');
+        link.innerHTML = `<a href="detalhe.html?id=${serieDestaque.id}"><img src="${serieDestaque.poster}" referrerpolicy="no-referrer"></a>`;
+        divSerieFav.appendChild(link);
+        const nome = document.createElement('p');
+        nome.textContent = serieDestaque.nome;
+        divSerieFav.appendChild(nome);
+    }
+    else{
+        const texto = document.createElement('h4');
+        texto.textContent = 'Destaque uma série favorita';
+        divSerieFav.appendChild(texto);
+        const botao = document.createElement('button');
+        botao.id = 'abrir-modal';
+        botao.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus preview-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>'
+        divSerieFav.appendChild(botao);
+    }
     sectionUser.innerHTML =
         `   
         <img src="${usuarioCorrente.foto}" alt="Foto de perfil">
         <h3>${usuarioCorrente.login}</h3>
         <h2><b>Série favorita</b></h2>
         <div class="serie-fav">
-            <h4>Destaque uma série favorita</h4>
-            <button id="abrir-modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus preview-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg></button>
+        <h4>Destaque uma série favorita</h4>
+        <button id="abrir-modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus preview-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg></button>
         </div>
         <dialog id="modal-serie">
         <h2><b>Alterar série destacada</b></h2>
+        <div id="lista-favoritas" class="lista-favoritas"></div>
         <div>
-            <button id="salvar-foto">Salvar</button>
+            <button id="salvar-destaque">Salvar</button>
             <button id="fechar-modal">Cancelar</button>
         </div>
         </dialog>
         `
+    alteraSerieDestaque();
+}
+async function alteraSerieDestaque() {
+    const divSerieFav = document.querySelector('.serie-fav');
+    if (usuarioCorrente.serie_destaque != null) {
+        const respDestaque = await fetch(`${API}/series/${usuarioCorrente.serie_destaque}`);
+        const serieDestaque = await respDestaque.json();
+        divSerieFav.innerHTML = '';
+        divSerieFav.classList.add('ativo');
+        const link = document.createElement('container');
+        link.innerHTML = `<a href="detalhe.html?id=${serieDestaque.id}"><img src="${serieDestaque.poster}" referrerpolicy="no-referrer"></a>`;
+        divSerieFav.appendChild(link);
+        const nome = document.createElement('p');
+        nome.textContent = serieDestaque.nome;
+        divSerieFav.appendChild(nome);
+    }
+    else {
+        divSerieFav.innerHTML = `
+        <h4>Destaque uma série favorita</h4>
+        <button id="abrir-modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus preview-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg></button>
+        `;
+       
+    }
 }
 atualizar();
 renderUser();
@@ -161,12 +214,56 @@ toggle.addEventListener('click', () => {
     toggle.setAttribute('aria-expanded', aberto);
     toggle.textContent = aberto ? '✕' : '☰';
 });
-const modal = document.getElementById('modal-serie');
 
-document.getElementById('abrir-modal').addEventListener('click', () => {
-  modal.showModal();
-});
 
-document.getElementById('fechar-modal').addEventListener('click', () => {
-  modal.close();
+
+const lista = document.getElementById('lista-favoritas');
+const btnSalvar = document.getElementById('salvar-destaque');
+ const modal = document.getElementById('modal-serie');
+        document.getElementById('abrir-modal').addEventListener('click', abrirModalDestaque);
+
+        document.getElementById('fechar-modal').addEventListener('click', () => {
+            modal.close();
+        });
+
+async function abrirModalDestaque() {
+    serieSelecionada = null;
+    btnSalvar.disabled = true;
+
+    const resp = await fetch(`${API}/series?favorito=true`);
+    const favoritas = await resp.json();
+
+    if (favoritas.length === 0) {
+        lista.textContent = 'Você ainda não favoritou nenhuma série.';
+    } else {
+        lista.innerHTML = '';
+        favoritas.forEach((s) => {
+            const opcao = document.createElement('button');
+            opcao.type = 'button';
+            opcao.className = 'opcao-serie';
+            opcao.innerHTML = `<img src="${s.poster}" alt="" referrerpolicy="no-referrer"><span>${s.nome}</span>`;
+
+            opcao.addEventListener('click', () => {
+                lista.querySelectorAll('.opcao-serie').forEach((o) => o.classList.remove('selecionada'));
+                opcao.classList.add('selecionada');
+                serieSelecionada = s;
+                btnSalvar.disabled = false;
+            });
+
+            lista.appendChild(opcao);
+        });
+    }
+
+    modal.showModal();
+}
+
+btnSalvar.addEventListener('click', async () => {
+    await fetch(`${API}/usuarios/${usuarioCorrente.id}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ serie_destaque: serieSelecionada.id })
+    });
+
+    alteraSerieDestaque();
+    modal.close();
 });
