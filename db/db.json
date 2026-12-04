@@ -8,7 +8,8 @@
       "categoria": "Crime",
       "descricaoCurta": "Narra a vida e a queda de Pablo Escobar, o implacável chefe do Cartel de Medellín, que também foi deputado, pai de família e visto pelos mais pobres como um novo Robin Hood.",
       "descricaoCompleta": "Na Colômbia dos anos 1970 e 1980, Pablo Escobar deixa o pequeno contrabando para fundar o Cartel de Medellín e construir um império bilionário do tráfico de cocaína. Enquanto compra políticos, financia obras para os mais pobres e chega a se eleger deputado, ele espalha violência pelo país. Os agentes da DEA Steve Murphy e Javier Peña, junto com a polícia colombiana, passam anos em uma caçada cada vez mais perigosa e moralmente turva até cercarem o criminoso.",
-      "id": 1
+      "id": 1,
+      "favorito": true
     },
     {
       "id": 2,
@@ -40,7 +41,7 @@
         "Emmy Internacional"
       ],
       "destaque": false,
-      "favorito": false
+      "favorito": true
     },
     {
       "id": 4,
@@ -57,7 +58,7 @@
         "Globo de Ouro"
       ],
       "destaque": false,
-      "favorito": true
+      "favorito": false
     },
     {
       "id": 5,
@@ -73,7 +74,7 @@
         "Emmy"
       ],
       "destaque": true,
-      "favorito": true
+      "favorito": false
     },
     {
       "id": 6,
@@ -894,7 +895,7 @@
       "nome": "Administrador do Sistema",
       "email": "admin@abc.com",
       "foto": "/assets/images/foto1.png",
-      "serie_destaque": 9
+      "serie_destaque": 5
     },
     {
       "id": 2,

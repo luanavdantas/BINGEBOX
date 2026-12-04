@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do usuário</title>
+    <script src="assets/js/login.js"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="mobile">
+            <img src="assets/images/logo.png" alt="Logo">
+            <h1>BINGEBOX</h1>
+        </div>
+        <div class="infos">
+            <img class="logo" src="assets/images/logo.png" alt="Logo">
+            <button class="menu-toggle">☰</button>
+            <nav class="menu">
+                <a href="home.html">Home</a>
+                <a href="aba.html">Séries</a>
+                <a href="chart.html">Gráfico</a>
+                <a href="cadastro.html" id="crud" hidden>Cadastro</a>
+                <a href="perfil.html" class="link-perfil">Perfil</a>
+                <button id="logout">Sair</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="user"></section>
+    </main>
+    <footer>
+        <p>Criado por Luana Dantas - PUC Minas 2026</p>
+        <div class="contato">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=luana.vsdantas@gmail.com" target="_blank">Email</a>
+            <a href="https://www.linkedin.com/in/luanavdantas">Linkedin</a>
+            <a href="https://www.github.com/luanavdantas">Github</a>
+        </div>
+    </footer>
+    <script src="assets/js/perfil.js"></script>
+    <script>
+        // Verifica se há sessão ativa; se não, redireciona para o login
+        if (!usuarioCorrente.login) {
+            window.location.href = LOGIN_URL;
+        }
+        else if (usuarioCorrente.login == 'admin') {
+            document.getElementById('crud').hidden = false;
+        }
+    </script>
+    <style>
+        .user {
+            width: 100%;
+        }
+    </style>
+</body>
+
+</html>

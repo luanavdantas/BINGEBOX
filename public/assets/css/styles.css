@@ -130,7 +130,9 @@ header h1 {
     cursor: pointer;
     width: 20px;
 }
-
+.link-perfil {
+  display: none;
+}
 /* CABEÇALHO - FIM*/
 
 /* MAIN - INÍCIO */
@@ -185,6 +187,7 @@ main h2 {
     border: none;
     cursor: pointer;
     color: #e0245e;
+    z-index: 5;
 }
 
 .favorito svg {
@@ -302,7 +305,6 @@ section img {
     border: 2px solid white;
     padding: 2%;
     width: 65%;
-    height: 300px;
     max-width: 100%;
     display: flex;
     flex-direction: column;
@@ -326,8 +328,8 @@ section img {
 #modal-serie {
   position: fixed;
   inset: 0;
-  margin: auto;                 /* centraliza na horizontal e vertical */
-  width: min(90vw, 480px);
+  margin: auto;                 
+  width: 60%;
   max-height: 80vh;
   padding: 24px;
   background: grey;
@@ -341,9 +343,8 @@ section img {
 }
 
 .lista-favoritas {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
   max-height: 50vh;
   overflow-y: auto;
   margin: 16px 0;
@@ -357,6 +358,7 @@ section img {
   color: inherit;
   cursor: pointer;
   text-align: center;
+  width: 9rem;
 }
 
 .opcao-serie img {
@@ -382,6 +384,7 @@ section img {
   background: transparent;
   color: white;
   cursor: pointer;
+  width: 50%;
 }
 
 .modal-acoes button:disabled {
@@ -389,7 +392,24 @@ section img {
   cursor: not-allowed;
 }
 .ativo{
-    border: 0;
+    border: none;
+}
+.serie-destaque{
+    width:100%;
+}
+.minha-div{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.editar-destaque{
+    width: 25px;
+}
+.editar-destaque svg{
+    width: 100%;
 }
 /* SECTION - FIM */
 
@@ -531,10 +551,6 @@ footer p {
         background-color: lightgray;
     }
 
-    section {
-        display: none;
-    }
-
     main {
         clear: both;
         width: 100%;
@@ -601,6 +617,9 @@ footer p {
     .menu button {
         margin: 14px 20px;
     }
+    .link-perfil {
+  display: block;
+}
 }
 
 /* MEDIA QUERIES - FIM */
