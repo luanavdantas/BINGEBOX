@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perfil do usuário</title>
     <script src="assets/js/login.js"></script>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
@@ -29,15 +30,20 @@
             </nav>
         </div>
     </header>
-    <main>
-        <section class="user"></section>
-    </main>
+    <section class="user"></section>
     <footer>
-        <p>Criado por Luana Dantas - PUC Minas 2026</p>
+        <img src="assets/images/foto profissional.jpeg" alt="">
+        <div id="infos-dev">
+            <h3>Criado por Luana Vieira Sá Dantas</h3>
+            <p>Graduanda em Ciência da Computação na PUC Minas, motivada pela resolução de problemas complexos através
+                da tecnologia e do desenvolvimento de software. Gosto de transformar ideias em projetos que funcionam, e
+                o BingeBox é um deles, uma plataforma para quem ama séries tanto quanto eu.</p>
+        </div>
         <div class="contato">
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=luana.vsdantas@gmail.com" target="_blank">Email</a>
             <a href="https://www.linkedin.com/in/luanavdantas">Linkedin</a>
             <a href="https://www.github.com/luanavdantas">Github</a>
+            <a href="">(Ciência da Computação PUC Minas 2026/2 - Turma 02 de Desenvolvimento de Interfaces Web)</a>
         </div>
     </footer>
     <script src="assets/js/perfil.js"></script>
@@ -51,8 +57,31 @@
         }
     </script>
     <style>
+        .user p,
+        .user h4,
+        .user h5,
+        .user h3 {
+            color: black;
+            padding: 0;
+        }
+
         .user {
             width: 100%;
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: flex-start;
+            flex-direction: column;
+            align-items: center;
+            border: 0;
+            background-color: lightgray;
+        }
+
+        .serie-fav {
+            padding: 0;
+        }
+
+        .editar-destaque svg {
+            color: #000;
         }
     </style>
 </body>

@@ -105,6 +105,7 @@ async function alteraSerieDestaque() {
         lapis.innerHTML = iconeLapis;
         lapis.addEventListener('click', abrirModalDestaque);
         minhaDiv.appendChild(lapis);
+        
         divSerieFav.appendChild(minhaDiv);
     } else {
         // Sem série em destaque: mensagem e botão de "+"

@@ -18,15 +18,15 @@
   --wt-border: 224 222 229;
   --wt-subtle: 246 245 249;
 
-  --bs-primary: #5430bf;
+  --bs-primary: #bf3030;
   --bs-primary-rgb: 84, 48, 191;
   --bs-body-font-family: "Geist", system-ui, -apple-system, sans-serif;
   --bs-body-color: #0a0a0a;
   --bs-body-bg: #ffffff;
   --bs-border-color: #e0dee5;
   --bs-border-radius: 0.5rem;
-  --bs-link-color: #5922a5;
-  --bs-link-hover-color: #5430bf;
+  --bs-link-color: #a52222;
+  --bs-link-hover-color: #bf3030;
   --bs-secondary-color: #58555f;
   --bs-tertiary-bg: #f6f5f9;
   --bs-font-monospace: "Geist Mono", ui-monospace, Consolas, monospace;

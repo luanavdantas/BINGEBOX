@@ -6,11 +6,12 @@
 h2,
 h3 {
     font-family: Verdana;
+    font-weight: 800;
 }
 
 p,
 h1,
-a {
+a, h4 {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
@@ -264,7 +265,7 @@ main h2 {
 
 /* SECTION - INÍCIO */
 
-section {
+.user {
     background-color: gray;
     color: white;
     box-sizing: border-box;
@@ -280,20 +281,20 @@ section {
     padding-bottom: 12%;
 }
 
-section h3,
-section h2 {
+.user h3,
+.user h2, .user h4, .user h5 {
     display: flex;
     justify-content: center;
     padding-bottom: 15px;
 }
 
-section h1 {
+.user h1 {
     display: flex;
     justify-content: center;
     padding-bottom: 25px;
 }
 
-section img {
+.user img {
     width: 246px;
     max-width: 100%;
     height: auto;
@@ -311,7 +312,6 @@ section img {
     align-items: center;
     justify-content: center;
     text-align: center;
-    gap: 16px;
 }
 
 .serie-fav button {
@@ -405,6 +405,10 @@ section img {
     justify-content: center;
     align-items: center;
 }
+.minha-div h5{
+    margin:0;
+    padding: 0;
+}
 .editar-destaque{
     width: 25px;
 }
@@ -420,18 +424,23 @@ footer {
     padding: 15px;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     box-sizing: border-box;
     width: 100%;
     clear: both;
+    gap: 20px;
 }
-
 .contato a {
-    padding: 15px;
     text-decoration: none;
     color: white;
     font-size: 1.5rem;
 }
-
+.contato{
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 20px;
+    }
 footer a[href^="mailto:"] {
     position: relative;
     z-index: 10;
@@ -440,7 +449,16 @@ footer a[href^="mailto:"] {
 footer p {
     font-size: 1.5rem;
 }
-
+footer img{
+    width: 13%;
+    height: 13%;
+}
+#infos-dev{
+    width: 85%;
+}
+footer h3{
+    padding-bottom: 2%;
+}
 /* RODAPÉ - FIM */
 
 /* MEDIA QUERIES - INÍCIO */
@@ -485,6 +503,12 @@ footer p {
 
     footer p {
         font-size: 1.5rem;
+    }
+    footer img{
+        width: 30%;
+    }
+    #infos-dev{
+        width: 65%;
     }
 }
 
@@ -564,9 +588,6 @@ footer p {
         font-size: small;
     }
 
-    .serie10 {
-        display: none;
-    }
 
     footer {
         display: block;
@@ -577,12 +598,20 @@ footer p {
     footer p {
         font-size: 1rem;
     }
-
+    footer img{
+        width: 100%;
+        margin: 2% 0;
+    }
+    #infos-dev{
+        width: 100%;
+    }
+    #infos-dev h3{
+        padding-bottom: 2%;
+    }
     .contato a {
         padding-left: 0;
         font-size: 1rem;
     }
-
     .infos {
         padding-top: 0;
     }
@@ -619,6 +648,12 @@ footer p {
     }
     .link-perfil {
   display: block;
+}
+.user{
+    display: none;
+}
+.contato{
+    padding-top: 2%;
 }
 }
 
